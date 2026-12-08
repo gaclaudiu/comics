@@ -90,4 +90,8 @@ window.EPISODES = [
     title_ro: "Plecat de la birou",
     teaser_ro: "Outlook-ul a picat. Fără emailuri, fără ședințe. Dan are brusc o zi întreagă liberă și știe exact unde s-o petreacă.",
     teaser: "Outlook is down. No emails, no meetings. Dan suddenly has a whole free day, and he knows exactly where to spend it." },
+  { num: 23, title: "Snow Legs", file: "023-snow-legs.html", date: "2026-12-08",
+    title_ro: "Picioare pe gheață",
+    teaser_ro: "100 de fandări la CrossFit. Apoi Dan iese din sală și descoperă că a nins peste tot. Cu picioare de piftie.",
+    teaser: "100 lunges at CrossFit. Then Dan steps outside and discovers it has snowed everywhere. On legs made of jelly." },
 ];
