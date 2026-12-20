@@ -94,4 +94,8 @@ window.EPISODES = [
     title_ro: "Picioare pe gheață",
     teaser_ro: "100 de fandări la CrossFit. Apoi Dan iese din sală și descoperă că a nins peste tot. Cu picioare de piftie.",
     teaser: "100 lunges at CrossFit. Then Dan steps outside and discovers it has snowed everywhere. On legs made of jelly." },
+  { num: 24, title: "Easy Mode", file: "024-easy-mode.html", date: "2026-12-20",
+    title_ro: "Modul ușor",
+    teaser_ro: "După cinci luni de CrossFit, Dan intră într-o sală obișnuită. Oglinzi, ventilatoare, pauze. Totul pare suspect de ușor.",
+    teaser: "After five months of CrossFit, Dan walks into a regular gym. Mirrors, fans, rest breaks. Everything seems suspiciously easy." },
 ];
