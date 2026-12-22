@@ -98,4 +98,8 @@ window.EPISODES = [
     title_ro: "Modul ușor",
     teaser_ro: "După cinci luni de CrossFit, Dan intră într-o sală obișnuită. Oglinzi, ventilatoare, pauze. Totul pare suspect de ușor.",
     teaser: "After five months of CrossFit, Dan walks into a regular gym. Mirrors, fans, rest breaks. Everything seems suspiciously easy." },
+  { num: 25, title: "Sarmale Curls", file: "025-sarmale-curls.html", date: "2026-12-22",
+    title_ro: "Flexii cu sarmale",
+    teaser_ro: "Sala e închisă de sărbători, dar bucătăria Mamei e plină: sarmalele devin gantere, iar cârnatul devine bară.",
+    teaser: "The gym is closed for the holidays, but Mama's kitchen is fully equipped: sarmale become dumbbells and the sausage becomes a barbell." },
 ];
