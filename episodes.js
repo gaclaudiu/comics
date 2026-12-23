@@ -102,4 +102,8 @@ window.EPISODES = [
     title_ro: "Flexii cu sarmale",
     teaser_ro: "Sala e închisă de sărbători, dar bucătăria Mamei e plină: sarmalele devin gantere, iar cârnatul devine bară.",
     teaser: "The gym is closed for the holidays, but Mama's kitchen is fully equipped: sarmale become dumbbells and the sausage becomes a barbell." },
+  { num: 26, title: "Pig Day CrossFit", file: "026-pig-day.html", date: "2026-12-23",
+    title_ro: "CrossFit de Ignat",
+    teaser_ro: "Ziua porcului în satul Mamei: lemne, ceaun, mașina de tocat cu manivelă și un cârnat fără sfârșit. Dan se antrenează. Blob mănâncă.",
+    teaser: "Pig day in Mama's village: firewood, a cauldron, a hand-cranked grinder and one endless sausage. Dan trains. Blob eats." },
 ];
