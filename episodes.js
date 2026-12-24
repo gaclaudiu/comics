@@ -106,4 +106,8 @@ window.EPISODES = [
     title_ro: "CrossFit de Ignat",
     teaser_ro: "Ziua porcului în satul Mamei: lemne, ceaun, mașina de tocat cu manivelă și un cârnat fără sfârșit. Dan se antrenează. Blob mănâncă.",
     teaser: "Pig day in Mama's village: firewood, a cauldron, a hand-cranked grinder and one endless sausage. Dan trains. Blob eats." },
+  { num: 27, title: "Gym Carols", file: "027-gym-carols.html", date: "2026-12-24",
+    title_ro: "Colindă la sală",
+    teaser_ro: "În Ajun, Dan merge cu steaua pe la Mama, vecini, tanti Lili… și sală. Colindătorii primesc daruri. Antrenoarea Ana are darul ei.",
+    teaser: "On Christmas Eve, Dan goes carolling: Mama, the neighbours, Aunt Lili… and the gym. Carollers get treats. Coach Ana has her own idea of a treat." },
 ];
